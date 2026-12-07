@@ -28,7 +28,7 @@
 
 我們秉持著開源分享、實用至上與追求精緻體驗的精神，致力於將多元的技術與數位藝術創意相結合，為社群與使用者帶來更便捷、美觀且強大的軟體體驗。
 
-- 🌐 **官方網站**：[https://jiaoyue.gay/](https://jiaoyue.org/)
+- 🌐 **官方網站**：[https://jiaoyue.org/](https://jiaoyue.org/)
 - 💬 **Discord 社群**：[https://jiaoyue.org/discord/](https://jiaoyue.org/discord/)
 - 📬 **聯絡信箱**：[jiaoyue0325@jiaoyue.org](mailto:jiaoyue0325@jiaoyue.org)
 
