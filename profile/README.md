@@ -14,7 +14,7 @@
   </p>
 
   <!-- Typing Animation -->
-  <a href="https://jiaoyue.gay">
+  <a href="https://jiaoyue.org">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=%E6%AD%A1%E8%BF%8E%E4%BE%86%E5%88%B0%E7%84%A6%E6%9C%88%E5%9C%98%E9%9A%8A+(Jiao+Yue+Team)+%F0%9F%90%BE;%E8%81%9A%E7%84%A6%E6%96%BC%E9%96%8B%E6%BA%90%E5%B7%A5%E5%85%B7%E3%80%81%E5%89%8D%E7%AB%AF%E6%87%89%E7%94%A8%E8%88%87+AI+%E6%9C%8D%E5%8B%99;Building+modern+and+creative+open-source+tools;%E8%AE%93%E5%89%B5%E6%84%8F%E8%88%87%E6%8A%80%E8%A1%93%E7%85%A7%E4%BA%AE%E7%B6%B2%E8%B7%AF%E7%9A%84%E6%AF%8F%E4%B8%80%E5%80%8B%E8%A7%92%E8%90%BD+%E2%9C%A8" alt="Typing SVG" />
   </a>
 
